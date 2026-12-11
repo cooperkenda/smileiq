@@ -1,0 +1,96 @@
+/*
+ * Candidate pins, tooltips and popups of the market map.
+ *
+ * Plain CSS because Leaflet builds these elements from HTML strings that the
+ * Tailwind scanner never sees. Every colour here is a design token; the data
+ * colours painted on the canvas live in _lib/map-colors.ts.
+ */
+
+.market-map .leaflet-container {
+  background: var(--muted);
+  font: inherit;
+}
+
+.market-map .leaflet-container:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: -2px;
+}
+
+/* The container inherits the page font, so the attribution line needs its
+   own small size back. */
+.market-map .leaflet-control-attribution {
+  font-size: 0.6875rem;
+}
+
+/* Ranked candidate site: a numbered disc. */
+
+.market-site-pin {
+  outline: none;
+}
+
+.market-site-pin__disc {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border: 2px solid var(--background);
+  border-radius: 9999px;
+  background: var(--foreground);
+  box-shadow: var(--card-shadow);
+  color: var(--background);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+/* Area tooltip and marker popups. */
+
+.market-map .leaflet-tooltip,
+.market-map .leaflet-popup-content-wrapper,
+.market-map .leaflet-popup-tip {
+  border: 1px solid var(--border);
+  background: var(--popover);
+  box-shadow: var(--card-shadow);
+  color: var(--popover-foreground);
+}
+
+.market-map .leaflet-tooltip::before {
+  display: none;
+}
+
+.market-map .leaflet-popup-content {
+  margin: 0.75rem 1rem;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+
+.market-map .leaflet-popup-content a {
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.market-tip {
+  min-width: 13rem;
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.market-tip__title {
+  font-weight: 600;
+}
+
+.market-tip__meta {
+  color: var(--muted-foreground);
+}
+
+.market-tip__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.market-tip__row > :first-child {
+  color: var(--muted-foreground);
+}

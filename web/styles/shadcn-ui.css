@@ -1,0 +1,157 @@
+/*
+* shadcn-ui.css
+*
+* Update the below to customize your Shadcn UI CSS Colors.
+* Refer to https://ui.shadcn.com/themes for applying new colors.
+* NB: apply the hsl function to the colors copied from the theme.
+ */
+
+/*
+ * Token architecture (three steps, one direction):
+ *
+ *   1. Brand tokens (--brand-*), named by ROLE, never by colour. The single
+ *      source of truth for the palette; change a colour here and nowhere else.
+ *   2. Semantic tokens (--primary, --muted, --destructive, ...), which point
+ *      at brand tokens. Components read these.
+ *   3. `@theme` in theme.css maps both sets to Tailwind utilities
+ *      (bg-primary, text-muted-foreground, bg-brand-accent, ...).
+ *
+ * Brand palette (SmileIQ: one deep teal-blue, cool neutral greys)
+ *
+ *   --brand-primary        #124F69  hsl(198 71% 24%)   primary actions, links, focus ring (9.0:1 on white)
+ *   --brand-ink            #1B232D  hsl(213 25% 14%)   text (15.9:1 on white)
+ *   --brand-accent         #1D7C72  hsl(174 62% 30%)   the one highlight colour (a dot, a chart series, a
+ *                                                       badge); never destructive, never a warning
+ *                                                       (5.0:1 on white, 4.6:1 on the muted surface)
+ *   --brand-danger         #AD1F2D  hsl(354 70% 40%)   destructive actions and errors (7.0:1 on white)
+ *   --brand-surface        #FFFFFF  hsl(0 0% 100%)     page, cards, popovers
+ *   --brand-surface-muted  #F2F4F7  hsl(216 24% 96%)   muted fills: secondary buttons, hover, table heads
+ *   --brand-success        #1D7242  hsl(146 60% 28%)   a finished state's dot (Done), set apart from the
+ *                                                       primary; a dot or an icon, never a fill
+ *                                                       (5.9:1 on white, 5.4:1 on the muted surface)
+ *   --brand-progress       #1C65C4  hsl(214 75% 44%)   a state under way (In progress, waiting on someone);
+ *                                                       a dot or an icon, never a fill
+ *                                                       (5.7:1 on white, 5.2:1 on the muted surface)
+ *   --admin-gold           #A37B14  hsl(43 78% 36%)    the super admin area only: the `/admin` sidebar's crown
+ *                                                       and its selected page tint (`bg-admin-gold/15`). A
+ *                                                       glyph or a tint, never text (3.9:1 on white)
+ *
+ * Semantic
+ *
+ *   --muted-foreground     #535F6E  hsl(215 14% 38%)   secondary text (6.5:1 on white, 5.9:1 on muted)
+ *   --warning              #9B6008  hsl(36 90% 32%)    warnings only: a dot, an icon or a short line of
+ *                                                       text on a neutral surface, never a fill
+ *                                                       (5.1:1 on white, 4.7:1 on the muted surface)
+ *
+ * The web app is light only: there is no `.dark` palette.
+ */
+
+@layer base {
+  :root {
+    --font-sans: -apple-system, BlinkMacSystemFont, var(--font-sans-fallback);
+    --font-heading: var(--font-sans);
+
+    /* The app bar's height: the header, the sidebar's head slot, every
+       `sticky top-(--app-header-h)` page block and the toolbar offsets under
+       it read this one value. */
+    --app-header-h: 3.5rem;
+
+    /* The public site header's height (`app/(site)/layout.tsx`): the sticky
+       header is exactly this tall, border included, and a full-height page
+       under it is `calc(100dvh - var(--site-header-h))`. */
+    --site-header-h: 3.5rem;
+
+    /* Brand tokens — single source of truth for the palette */
+    --brand-primary: hsl(198 71% 24%);
+    --brand-primary-foreground: hsl(0 0% 100%);
+    --brand-ink: hsl(213 25% 14%);
+    --brand-accent: hsl(174 62% 30%);
+    --brand-accent-foreground: hsl(0 0% 100%);
+    /* Destructive actions and errors only. */
+    --brand-danger: hsl(354 70% 40%);
+    --brand-danger-foreground: hsl(0 0% 100%);
+    --brand-surface: hsl(0 0% 100%);
+    --brand-surface-muted: hsl(216 24% 96%);
+    /* State dots: a finished state and one under way. Dots and icons only. */
+    --brand-success: hsl(146 60% 28%);
+    --brand-progress: hsl(214 75% 44%);
+    /* The super admin area only (`/admin`): the sidebar's crown and the
+       selected page's tint, so it is obvious you are in the admin area. */
+    --admin-gold: hsl(43 78% 36%);
+    /* Practice ownership categories: map pins, legend dots and the share bar
+       on the practices explorer. Always paired with a text label. */
+    --ownership-independent: hsl(174 62% 30%);
+    --ownership-group: hsl(35 88% 40%);
+    --ownership-dso: hsl(262 48% 46%);
+    --ownership-unknown: hsl(214 14% 56%);
+    /* Data confidence levels (`confidence_level`): the dot on a provenance
+       or technology badge, beside the level's word. Dots only, never a fill
+       or text. */
+    --confidence-confirmed: var(--brand-success);
+    --confidence-estimated: var(--brand-progress);
+    --confidence-inferred: var(--warning);
+    --confidence-unverified: var(--muted-foreground);
+
+    --background: var(--brand-surface);
+    --foreground: var(--brand-ink);
+
+    --card: var(--brand-surface);
+    --card-foreground: var(--brand-ink);
+
+    --popover: var(--brand-surface);
+    --popover-foreground: var(--brand-ink);
+
+    --primary: var(--brand-primary);
+    --primary-foreground: var(--brand-primary-foreground);
+
+    --secondary: var(--brand-surface-muted);
+    --secondary-foreground: var(--brand-ink);
+
+    --muted: var(--brand-surface-muted);
+    --muted-foreground: hsl(215 14% 38%);
+
+    /* shadcn's `accent` is the quiet hover / selected fill, not the brand's
+       highlight colour (that one is `brand-accent`). */
+    --accent: var(--brand-surface-muted);
+    --accent-foreground: var(--brand-ink);
+
+    --destructive: var(--brand-danger);
+    --destructive-foreground: var(--brand-danger-foreground);
+
+    /* Warnings only: a warm amber dark enough to carry text (5.1:1 on
+       white). Used as a dot, an icon or a short line of text on a neutral
+       surface, never a fill. */
+    --warning: hsl(36 90% 32%);
+    --warning-foreground: hsl(0 0% 100%);
+
+    --border: hsl(214 20% 89%);
+    /* Controls (inputs, selects, outline buttons) carry a darker hairline
+       than cards and dividers do: a framed control reads as interactive and
+       a card edge stays quiet. */
+    --input: hsl(214 16% 80%);
+    --ring: var(--brand-primary);
+
+    --radius: 0.5rem;
+
+    /* Card elevation: a hairline border plus a two-step shadow that lifts
+       the card off the muted page background. Consumed through the
+       `shadow-card` utility. */
+    --card-shadow:
+      0 1px 2px 0 hsl(0 0% 0% / 0.06), 0 1px 3px 0 hsl(0 0% 0% / 0.08);
+
+    --chart-1: var(--brand-primary);
+    --chart-2: var(--brand-accent);
+    --chart-3: hsl(198 45% 46%);
+    --chart-4: hsl(174 40% 58%);
+    --chart-5: hsl(214 16% 80%);
+
+    --sidebar-background: var(--brand-surface);
+    --sidebar-foreground: var(--brand-ink);
+    --sidebar-primary: var(--brand-primary);
+    --sidebar-primary-foreground: var(--brand-primary-foreground);
+    --sidebar-accent: var(--brand-surface-muted);
+    --sidebar-accent-foreground: var(--brand-ink);
+    --sidebar-border: var(--border);
+    --sidebar-ring: var(--brand-primary);
+  }
+}

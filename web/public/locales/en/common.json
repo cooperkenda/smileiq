@@ -1,0 +1,96 @@
+{
+  "adminResearch": {
+    "columns": {
+      "duration": "Duration",
+      "error": "Error",
+      "fields": "Fields Updated",
+      "mode": "Mode",
+      "practice": "Practice",
+      "searches": "Searches",
+      "started": "Started",
+      "status": "Status"
+    },
+    "detail": {
+      "duration": "Duration",
+      "error": "Error",
+      "extracted": "Extracted Data",
+      "fields": "Fields Updated",
+      "loadFailed": "The run didn't load.",
+      "model": "Model",
+      "noExtracted": "Nothing extracted yet.",
+      "noFields": "No practice fields changed.",
+      "noNotes": "No notes yet.",
+      "notes": "Research Notes",
+      "openPractice": "Open Practice",
+      "searches": "Searches",
+      "started": "Started",
+      "summary": "Summary",
+      "tokens": "Tokens",
+      "tokensValue": "{{input}} in, {{output}} out"
+    },
+    "empty": {
+      "hint": "Pick a practice above and run research. Each run shows here with what it found.",
+      "title": "No research runs yet"
+    },
+    "fieldCount_one": "{{count}} field",
+    "fieldCount_other": "{{count}} fields",
+    "modes": {
+      "full": "Full",
+      "fullHint": "Everything: contact, hours, billing, reviews, team, ownership and software. Two to four minutes.",
+      "quick": "Quick",
+      "quickHint": "Contact, practice details, ownership and software. About a minute."
+    },
+    "run": {
+      "card": "Run Research",
+      "mode": "Mode",
+      "noPractices": "No practices found.",
+      "pickPractice": "Pick a practice",
+      "practice": "Practice",
+      "searchPractices": "Search practices...",
+      "start": "Run Research",
+      "started": "Research started on {{name}}",
+      "starting": "Starting research...",
+      "startFailed": "Research didn't start."
+    },
+    "statuses": {
+      "failed": "Failed",
+      "running": "Running",
+      "stalled": "Stalled",
+      "succeeded": "Succeeded"
+    },
+    "tiles": {
+      "failedToday": "Failed Today",
+      "runningNow": "Running Now",
+      "today": "Runs Today"
+    },
+    "title": "Research"
+  },
+  "back": "Back",
+  "backToHomePage": "Back to home",
+  "clear": "Clear",
+  "errorPageHeading": "500",
+  "genericError": "Something went wrong",
+  "genericErrorSubHeading": "An unexpected problem stopped this page from loading. Try again in a moment.",
+  "goBack": "Try again",
+  "newVersionAvailable": "A new version is available",
+  "newVersionAvailableDescription": "Reload the page to get the latest version of the app.",
+  "newVersionSubmitButton": "Reload",
+  "noData": "No data",
+  "notFound": "Not found",
+  "pageNotFound": "Page not found",
+  "pageNotFoundHeading": "404",
+  "pageNotFoundSubHeading": "This page does not exist or has moved. Check the address, or go back to the home page.",
+  "placeholderAccent": "Accent",
+  "placeholderBadge": "Scaffold",
+  "placeholderCardDescription": "A few kit components, to show the tokens working. The product pages replace this page.",
+  "placeholderCardTitle": "Design tokens",
+  "placeholderDestructive": "Destructive",
+  "placeholderGhost": "Ghost",
+  "placeholderOutline": "Outline",
+  "placeholderPrimary": "Primary",
+  "placeholderSearchHint": "City or postal code",
+  "placeholderSecondary": "Secondary",
+  "placeholderSuccess": "Success",
+  "placeholderWarning": "Warning",
+  "search": "Search"
+}

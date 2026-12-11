@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sL -A \"Mozilla/5.0 \\(Macintosh; Intel Mac OS X 10_15_7\\)\" \"https://passiondental.ca/patient/find-a-dental-clinic\" -o passion.html)",
+      "Bash(python3 -)",
+      "Bash(curl -s '__TRACKED_VAR__/practices?select=id,name&limit=2' -H 'apikey: __TRACKED_VAR__')",
+      "Bash(yes)",
+      "Bash(npx shadcn@latest add table select tabs skeleton tooltip separator)",
+      "Bash(npm install *)",
+      "Bash(cd /Users/cooperkenda/Projects/smileiq *)",
+      "Bash(curl -s http://localhost:3000/dsos/passion-dental-group)",
+      "Bash(curl -s '__TRACKED_VAR__/dsos?select=*,parent:dsos!dsos_parent_dso_id_fkey\\(id,name,slug\\)&slug=eq.passion-dental-group' -H 'apikey: __TRACKED_VAR__')",
+      "Bash(curl -s '__TRACKED_VAR__/practices?select=*,dso:dsos\\(id,name,slug,parent_dso_id\\),owner:owners\\(id,name,kind,dso:dsos\\(id,name,slug\\)\\),practice_providers\\(role,is_owner,start_date,end_date,provider:providers\\(*\\)\\),practice_technologies\\(is_current,confidence,last_detected_at,technology:technologies\\(name,category,vendor\\)\\),growth_signals\\(*\\),review_snapshots\\(*\\)&slug=eq.airdrie-family-dentists' -H 'apikey: __TRACKED_VAR__')"
+    ],
+    "additionalDirectories": [
+      "/Users/cooperkenda/Projects/smileiq/app/(app)/practices"
+    ]
+  }
+}

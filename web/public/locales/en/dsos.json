@@ -1,0 +1,33 @@
+{
+  "back": "DSOs",
+  "description": "Dental service organizations and the practices they own.",
+  "empty": "No DSOs loaded yet.",
+  "headquartersUnknown": "Headquarters unknown",
+  "members": {
+    "city": "City",
+    "empty": "No member practices recorded.",
+    "lastVerified": "Last verified",
+    "ownership": "Ownership",
+    "practice": "Practice",
+    "province": "Province",
+    "title": "Member practices ({{count}})"
+  },
+  "organization": {
+    "founded": "Founded",
+    "headquarters": "Headquarters",
+    "legalName": "Legal name",
+    "ownershipModel": "Ownership model",
+    "title": "Organization",
+    "website": "Website"
+  },
+  "practiceCount_one": "{{formatted}} practice",
+  "practiceCount_other": "{{formatted}} practices",
+  "spread": {
+    "empty": "No member practices yet.",
+    "title": "Geographic spread",
+    "unknownProvince": "Unknown"
+  },
+  "subBrandOf": "Sub-brand of",
+  "subBrands": "Sub-brands",
+  "title": "DSOs & groups"
+}

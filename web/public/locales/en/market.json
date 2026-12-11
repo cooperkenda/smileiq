@@ -1,0 +1,132 @@
+{
+  "clinics": {
+    "caption": "A resident counts toward every clinic in their reach: {{urban}} km in cities and towns, {{rural}} km in rural areas. Per clinic: each resident split evenly over the clinics they can reach. Score: where that number ranks among clinics in the same setting, from 0 to 100; higher means less competition.",
+    "clinic": "Clinic",
+    "clinics": "Clinics",
+    "intro": "Clinics with the most residents to themselves, compared with clinics in the same kind of place: city against city, rural against rural.",
+    "perClinic": "Per clinic",
+    "residents": "Residents",
+    "score": "Score",
+    "unnamed": "Unnamed dental clinic"
+  },
+  "competition": {
+    "levels": {
+      "average": "Average",
+      "high": "High",
+      "low": "Low",
+      "veryHigh": "Very high",
+      "veryLow": "Very low"
+    },
+    "line": "Competition: {{level}}. More residents per clinic than {{score}}% of {{peers}} in this market.",
+    "peers": {
+      "all": "clinics",
+      "rural": "rural clinics",
+      "urban": "urban clinics"
+    }
+  },
+  "controls": {
+    "catchment": "Catchment",
+    "catchmentOption": "{{urban}} km city, {{rural}} km rural",
+    "layer": "Colour areas by",
+    "market": "Market",
+    "place": "Zoom to",
+    "placeEmpty": "No city or town found.",
+    "placePlaceholder": "City or town",
+    "placeResidents": "{{residents}} residents",
+    "placeSearch": "Search cities and towns...",
+    "showClinics": "Clinics",
+    "showSites": "Candidate sites",
+    "showTracked": "In SmileIQ ({{count}})"
+  },
+  "description": "Dental clinics against the people who live near them, down to the smallest census area with a published population.",
+  "empty": "No market data has been built yet.",
+  "layers": {
+    "access": "Clinic supply vs. market average",
+    "density": "Population density",
+    "unserved": "Under-served residents"
+  },
+  "legend": {
+    "access": {
+      "above": "125% to 200%",
+      "average": "About average",
+      "below": "50% to 80%",
+      "overDouble": "Over double",
+      "title": "Clinics per resident in reach, as a share of the market average",
+      "underHalf": "Under half"
+    },
+    "candidateSite": "Candidate site, ranked",
+    "clinic": "Dental clinic",
+    "density": {
+      "title": "Residents per km²"
+    },
+    "fainter": "Fainter fill means fewer residents per km².",
+    "noResidents": "No residents",
+    "range": {
+      "all": "All areas",
+      "between": "{{from}} to {{to}}",
+      "over": "{{value}} or more",
+      "under": "Under {{value}}"
+    },
+    "tracked": "In SmileIQ",
+    "unserved": {
+      "empty": "At or above average",
+      "title": "Residents short of market average clinic supply, per area"
+    }
+  },
+  "loadError": "The data files for this market could not be loaded.",
+  "map": {
+    "area": "Census area {{id}}",
+    "clinicSummary_one": "{{residents}} residents have it in reach. {{formatted}} clinic within {{radius}} km. {{perClinic}} residents per clinic.",
+    "clinicSummary_other": "{{residents}} residents have it in reach. {{formatted}} clinics within {{radius}} km. {{perClinic}} residents per clinic.",
+    "clinicsNear": "Clinics within {{radius}} km",
+    "density": "Residents per km²",
+    "inSmileiq": "In the SmileIQ database",
+    "per10k": "Clinics per 10k residents",
+    "per10kValue": "{{value}} (market {{market}})",
+    "residents": "Residents",
+    "setting": "Setting",
+    "shareOfAverage": "Share of market average",
+    "siteSummary_one": "{{unserved}} under-served of {{residents}} residents who would have it in reach, with {{formatted}} clinic within {{radius}} km. Room for about {{gap}} more to match the market.",
+    "siteSummary_other": "{{unserved}} under-served of {{residents}} residents who would have it in reach, with {{formatted}} clinics within {{radius}} km. Room for about {{gap}} more to match the market.",
+    "siteTitle": "Candidate site {{rank}}",
+    "website": "Website"
+  },
+  "method": "Supply is measured with a two-step floating catchment: each clinic is shared among everyone who has it in reach, and an area's supply is the sum of its share of every clinic in reach. Reach depends on where people live: a short drive in cities and towns (at least 400 residents per km², Statistics Canada's population centre threshold), a longer one in rural areas, where people drive into town. Clinic locations come from an open places dataset that still misses some clinics and lists others twice, and population is as of the census named below. Treat a gap as a lead to verify, not a confirmed absence.",
+  "setting": {
+    "rural": "Rural, {{radius}} km reach",
+    "urban": "Urban, {{radius}} km reach"
+  },
+  "sites": {
+    "area": "Area",
+    "caption": "Residents count toward a site if it is in their reach: {{urban}} km in cities and towns, {{rural}} km in rural areas. Under-served: residents beyond what nearby clinics cover at the market average rate. Room for: clinics the catchment could add before reaching that average.",
+    "clinics": "Clinics",
+    "fromCentre": "{{distance}} km {{bearing}} of centre",
+    "intro": "The catchments with the most residents short of the market's average clinic supply. Select a row to see it on the map.",
+    "residents": "Residents",
+    "roomFor": "Room for",
+    "underServed": "Under-served"
+  },
+  "source": "{{vintage}}, retrieved {{date}}. {{licence}}.",
+  "sourcesTitle": "Sources",
+  "stats": {
+    "clinics": "Dental clinics mapped",
+    "lowAccess": "Residents under {{percent}}% of average supply",
+    "lowAccessShare": "{{percent}}% of the market",
+    "per10k": "Clinics per 10,000 residents",
+    "residents": "Residents"
+  },
+  "tabs": {
+    "clinics": "Low Competition Clinics",
+    "sites": "Where to Open",
+    "tracked": "In SmileIQ"
+  },
+  "title": "Market Map",
+  "tracked": {
+    "caption": "Each practice takes the rating of the mapped clinic at its address. A practice the open data misses is rated as one more clinic at its location.",
+    "competition": "Competition",
+    "empty": "None of our practices with a map location fall inside this market.",
+    "intro": "Every practice in our database inside this market, rated for competition against clinics in the same setting.",
+    "practice": "Practice",
+    "unmatched": "Not in open data"
+  }
+}

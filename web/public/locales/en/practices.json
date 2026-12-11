@@ -1,0 +1,148 @@
+{
+  "actions": {
+    "exportCsv": "Export CSV",
+    "exportHint_one": "Export {{formatted}} practice as CSV",
+    "exportHint_other": "Export {{formatted}} practices as CSV",
+    "saveCapped": "Saves the first {{limit}} of {{total}} practices"
+  },
+  "card": {
+    "close": "Close preview",
+    "dentists": "Dentists",
+    "lastVerified": "Last verified",
+    "latestSignal": "Latest signal",
+    "newPatients": "New patients",
+    "newPatientsNo": "Not accepting",
+    "newPatientsYes": "Accepting",
+    "openedYear": "Opened",
+    "operatories": "Operatories",
+    "owner": "Owner",
+    "phone": "Call {{phone}}",
+    "pms": "Practice software",
+    "reviewCount_one": "({{formatted}} review)",
+    "reviewCount_other": "({{formatted}} reviews)",
+    "statusClosed": "Closed",
+    "statusInactive": "Inactive",
+    "viewProfile": "View profile",
+    "website": "Website"
+  },
+  "counts": {
+    "label": "Practice counts",
+    "total": "Total"
+  },
+  "description": "Search, map and compare dental practices by location and ownership.",
+  "filters": {
+    "activeCount_one": "{{count}} filter applied",
+    "activeCount_other": "{{count}} filters applied",
+    "button": "Filters",
+    "chip": "{{label}}: {{value}}",
+    "clearAll": "Clear all",
+    "dso": "DSO",
+    "groupLabel": "Filters",
+    "hideRail": "Hide filters",
+    "noDsos": "No DSOs found.",
+    "noProvinces": "No provinces found.",
+    "noSpecialties": "No specialties found.",
+    "ownership": "Ownership",
+    "province": "Province",
+    "remove": "Remove filter {{label}}",
+    "searchDsos": "Search DSOs...",
+    "searchProvinces": "Search provinces...",
+    "searchSpecialties": "Search specialties...",
+    "showLess": "Show less",
+    "showMore": "Show {{count}} more",
+    "showRail": "Show filters",
+    "showResults_one": "Show {{formatted}} Practice",
+    "showResults_other": "Show {{formatted}} Practices",
+    "specialty": "Specialty"
+  },
+  "map": {
+    "cluster_one": "{{formatted}} practice",
+    "cluster_other": "{{formatted}} practices",
+    "locationBlocked": "Location access is blocked. Allow it in your browser settings.",
+    "locationTimeout": "Finding your location took too long. Try again.",
+    "locationUnavailable": "Your location is not available right now.",
+    "locationUnsupported": "This browser cannot share your location.",
+    "myLocation": "My location",
+    "quickSave": "Save {{name}} to a list",
+    "quickSaveFailed": "The practice could not be saved. Try again.",
+    "quickSaved": "{{name}} is saved",
+    "regionLabel": "Map of practices",
+    "satellite": "Satellite",
+    "yourLocation": "Your location",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out"
+  },
+  "notices": {
+    "capped": "Showing the first {{shown}} of {{total}} practices. Narrow the filters to see the rest.",
+    "clearFilters": "Clear search and filters",
+    "noMatches": "No practices match your search.",
+    "noneMapped_one": "The matching practice has no map location yet.",
+    "noneMapped_other": "None of the {{formatted}} matching practices have a map location yet.",
+    "openUnmapped": "Show in table"
+  },
+  "ownership": {
+    "dso": "DSO",
+    "group": "Group",
+    "independent": "Independent",
+    "unknown": "Unknown"
+  },
+  "pagination": {
+    "next": "Next page",
+    "page": "Page {{page}} of {{pageCount}}",
+    "previous": "Previous page",
+    "range": "Showing {{from}} to {{to}} of {{total}}"
+  },
+  "results": {
+    "areaToggle": "Only show practices in the map area",
+    "count_one": "{{formatted}} practice",
+    "count_other": "{{formatted}} practices",
+    "countMapped_one": "{{formatted}} practice, {{mapped}} on the map",
+    "countMapped_other": "{{formatted}} practices, {{mapped}} on the map",
+    "emptyArea": "No practices in the map area. Zoom out or move the map.",
+    "inArea_one": "{{formatted}} practice in the map area",
+    "inArea_other": "{{formatted}} practices in the map area",
+    "regionLabel": "Results"
+  },
+  "search": {
+    "clear": "Clear search",
+    "label": "Search practices",
+    "placeholder": "Search by name or city"
+  },
+  "selection": {
+    "clear": "Clear",
+    "count_one": "{{formatted}} selected",
+    "count_other": "{{formatted}} selected",
+    "regionLabel": "Selected practices"
+  },
+  "stats": {
+    "inView_one": "{{formatted}} in view",
+    "inView_other": "{{formatted}} in view",
+    "mappedInView_one": "{{formatted}} location mapped in this view",
+    "mappedInView_other": "{{formatted}} locations mapped in this view",
+    "noneInView": "No practices in view",
+    "regionLabel": "Practices in view",
+    "zoomOut": "Zoom out to see more"
+  },
+  "table": {
+    "city": "City",
+    "dentists": "Dentists",
+    "dso": "DSO",
+    "lastVerified": "Last verified",
+    "ownership": "Ownership",
+    "practice": "Practice",
+    "province": "Province",
+    "selectPage": "Select all practices on this page",
+    "selectRow": "Select {{name}}"
+  },
+  "title": "Practices",
+  "toolbar": {
+    "label": "Results tools"
+  },
+  "views": {
+    "label": "View",
+    "map": "Map",
+    "showList": "Show list",
+    "split": "Split",
+    "table": "Table"
+  }
+}

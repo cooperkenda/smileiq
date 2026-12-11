@@ -1,0 +1,121 @@
+{
+  "back": "Lists",
+  "csv": {
+    "address": "Address",
+    "city": "City",
+    "dateAdded": "Date added",
+    "dentists": "Dentists",
+    "dso": "DSO",
+    "email": "Email",
+    "name": "Name",
+    "note": "Note",
+    "operatories": "Operatories",
+    "ownership": "Ownership",
+    "phone": "Phone",
+    "postalCode": "Postal code",
+    "province": "Province",
+    "website": "Website",
+    "yearOpened": "Year opened"
+  },
+  "delete": {
+    "body": "You're about to delete {{name}}.",
+    "cancel": "Cancel",
+    "confirm": "Delete list",
+    "title": "Delete list",
+    "warning": "This cannot be undone."
+  },
+  "description": "Practices you saved, in named lists you can open and export.",
+  "detail": {
+    "delete": "Delete",
+    "edit": "Edit",
+    "export": "Export CSV",
+    "updated": "Updated {{date}}"
+  },
+  "empty": {
+    "browse": "Browse practices",
+    "hint": "Save practices into a list to keep track of leads, then export it as a spreadsheet.",
+    "title": "Create your first list"
+  },
+  "errors": {
+    "descriptionTooLong": "Keep the description to 500 characters.",
+    "duplicateName": "You already have a list with this name.",
+    "failed": "Something went wrong. Try again.",
+    "listNotFound": "That list no longer exists.",
+    "nameRequired": "Enter a name for the list.",
+    "nameTooLong": "Keep the name to 80 characters.",
+    "practiceNotFound": "One of these practices is no longer in the directory."
+  },
+  "form": {
+    "cancel": "Cancel",
+    "create": "Create list",
+    "description": "Description",
+    "descriptionPlaceholder": "What this list is for",
+    "editTitle": "Edit list",
+    "name": "Name",
+    "namePlaceholder": "Enter a list name",
+    "newTitle": "New list",
+    "save": "Save changes"
+  },
+  "listEmpty": {
+    "browse": "Browse practices",
+    "hint": "Find practices on the practices page and save them to this list.",
+    "title": "No practices in this list yet"
+  },
+  "newList": "New list",
+  "practiceCount_one": "{{formatted}} practice",
+  "practiceCount_other": "{{formatted}} practices",
+  "save": {
+    "alreadyInList_one": "{{formatted}} was already in the list.",
+    "alreadyInList_other": "{{formatted}} were already in the list.",
+    "button": "Save",
+    "create": "Create",
+    "creatingList": "Creating list...",
+    "listsLabel": "Your lists",
+    "loadFailed": "Your lists could not be loaded.",
+    "many": {
+      "addedTo_one": "{{formatted}} practice added to {{name}}",
+      "addedTo_other": "{{formatted}} practices added to {{name}}",
+      "button": "Save to list",
+      "confirm_one": "Save {{formatted}} practice",
+      "confirm_other": "Save {{formatted}} practices",
+      "newList": "Or name a new list",
+      "pick": "Pick a list",
+      "saving": "Saving practices..."
+    },
+    "newListLabel": "New list",
+    "newListPlaceholder": "Name a new list",
+    "noLists": "You have no lists yet. Name one below.",
+    "removedFrom": "Removed from {{name}}",
+    "retry": "Try again",
+    "saved": "Saved",
+    "savedTo": "Saved to {{name}}",
+    "signIn": "Sign in",
+    "signInBody": "Saving practices needs an account. Sign in to keep lists of practices and export them.",
+    "signInTitle": "Save practices to lists",
+    "title": "Save to list"
+  },
+  "table": {
+    "added": "Date added",
+    "dso": "DSO",
+    "location": "City and province",
+    "ownership": "Ownership",
+    "phone": "Phone",
+    "practice": "Practice",
+    "remove": "Remove",
+    "removeLabel": "Remove {{name}} from this list",
+    "website": "Website"
+  },
+  "title": "Your lists",
+  "toasts": {
+    "created": "List created",
+    "creating": "Creating list...",
+    "deleted": "List deleted",
+    "deleting": "Deleting list...",
+    "open": "Open",
+    "removed": "{{name}} removed",
+    "removing": "Removing...",
+    "saved": "List saved",
+    "saving": "Saving...",
+    "undo": "Undo"
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "alberta",
+    "name": "Alberta",
+    "bbox": [
+      -120.00272,
+      48.99675,
+      -109.99966,
+      60.00007
+    ],
+    "population": 4262635,
+    "areas": 6203,
+    "clinics": 1830,
+    "sources": [
+      {
+        "name": "Statistics Canada, 2021 Census - Dissemination area cartographic boundary file (lda_000b21, via ArcGIS REST layer lda_000b21s_e)",
+        "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/12",
+        "licence": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+        "retrieved": "2026-12-10",
+        "vintage": "2021 Census"
+      },
+      {
+        "name": "Statistics Canada, Table 98-10-0015-01 Population and dwelling counts: Canada, provinces and territories, census subdivisions and dissemination areas",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810001501",
+        "licence": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+        "retrieved": "2026-12-10",
+        "vintage": "2021 Census"
+      },
+      {
+        "name": "Overture Maps Foundation, Places theme, dental clinics",
+        "url": "https://docs.overturemaps.org/guides/places/",
+        "licence": "CDLA-Permissive-2.0 and Apache-2.0 (https://docs.overturemaps.org/attribution/) (c) Overture Maps Foundation",
+        "retrieved": "2026-12-10",
+        "vintage": "Overture release 2026-11-18.0"
+      }
+    ]
+  }
+]

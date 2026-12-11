@@ -1,0 +1,24 @@
+/*
+* makerkit.css
+*
+* Makerkit-specific global styles
+* Use this file to add any global styles that are specific to Makerkit's components
+ */
+
+/* The marketing header's and footer's hairline: a plain border-colored rule
+   across the container (it faded out at both ends on a radial gradient). */
+.site-header > .container:before,
+.site-footer > .container:before {
+  background: var(--border);
+
+  bottom: 0;
+  content: '';
+  height: 1px;
+  left: 0;
+  position: absolute;
+  width: 100%;
+}
+
+.site-footer > .container:before {
+  top: 0;
+}

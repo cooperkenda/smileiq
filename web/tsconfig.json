@@ -1,0 +1,303 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "checkJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "noUncheckedIndexedAccess": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "tsBuildInfoFile": "node_modules/.cache/tsbuildinfo.json",
+    "paths": {
+      "~/*": [
+        "./app/*"
+      ],
+      "~/config/*": [
+        "./config/*"
+      ],
+      "~/components/*": [
+        "./components/*"
+      ],
+      "~/lib/*": [
+        "./lib/*"
+      ],
+      "@kit/admin": [
+        "./kit/admin/src/index.ts"
+      ],
+      "@kit/admin/components/*": [
+        "./kit/admin/src/components/*"
+      ],
+      "@kit/admin/utils/*": [
+        "./kit/admin/src/lib/server/utils/*"
+      ],
+      "@kit/auth/sign-in": [
+        "./kit/auth/src/sign-in.ts"
+      ],
+      "@kit/i18n": [
+        "./kit/i18n/src/index.ts"
+      ],
+      "@kit/i18n/client": [
+        "./kit/i18n/src/i18n.client.ts"
+      ],
+      "@kit/i18n/provider": [
+        "./kit/i18n/src/i18n-provider.tsx"
+      ],
+      "@kit/i18n/server": [
+        "./kit/i18n/src/i18n.server.ts"
+      ],
+      "@kit/monitoring-core": [
+        "./kit/monitoring-core/src/index.ts"
+      ],
+      "@kit/monitoring/components": [
+        "./kit/monitoring/src/components/index.ts"
+      ],
+      "@kit/monitoring/hooks": [
+        "./kit/monitoring/src/hooks/index.ts"
+      ],
+      "@kit/monitoring/instrumentation": [
+        "./kit/monitoring/src/instrumentation.ts"
+      ],
+      "@kit/monitoring/server": [
+        "./kit/monitoring/src/server.ts"
+      ],
+      "@kit/next/actions": [
+        "./kit/next/src/actions/index.ts"
+      ],
+      "@kit/next/routes": [
+        "./kit/next/src/routes/index.ts"
+      ],
+      "@kit/shared/events": [
+        "./kit/shared/src/events/index.tsx"
+      ],
+      "@kit/shared/logger": [
+        "./kit/shared/src/logger/index.ts"
+      ],
+      "@kit/shared/registry": [
+        "./kit/shared/src/registry/index.ts"
+      ],
+      "@kit/shared/utils": [
+        "./kit/shared/src/utils.ts"
+      ],
+      "@kit/supabase/auth": [
+        "./kit/supabase/src/auth.ts"
+      ],
+      "@kit/supabase/browser-client": [
+        "./kit/supabase/src/clients/browser-client.ts"
+      ],
+      "@kit/supabase/database": [
+        "./kit/supabase/src/database.types.ts"
+      ],
+      "@kit/supabase/hooks/*": [
+        "./kit/supabase/src/hooks/*"
+      ],
+      "@kit/supabase/jwks-cache": [
+        "./kit/supabase/src/jwks-cache.ts"
+      ],
+      "@kit/supabase/middleware-client": [
+        "./kit/supabase/src/clients/middleware-client.ts"
+      ],
+      "@kit/supabase/require-user": [
+        "./kit/supabase/src/require-user.ts"
+      ],
+      "@kit/supabase/server-admin-client": [
+        "./kit/supabase/src/clients/server-admin-client.ts"
+      ],
+      "@kit/supabase/server-client": [
+        "./kit/supabase/src/clients/server-client.ts"
+      ],
+      "@kit/supabase/types": [
+        "./kit/supabase/src/types.ts"
+      ],
+      "@kit/ui/alert": [
+        "./kit/ui/src/shadcn/alert.tsx"
+      ],
+      "@kit/ui/alert-dialog": [
+        "./kit/ui/src/shadcn/alert-dialog.tsx"
+      ],
+      "@kit/ui/app-breadcrumbs": [
+        "./kit/ui/src/makerkit/app-breadcrumbs.tsx"
+      ],
+      "@kit/ui/avatar": [
+        "./kit/ui/src/shadcn/avatar.tsx"
+      ],
+      "@kit/ui/badge": [
+        "./kit/ui/src/shadcn/badge.tsx"
+      ],
+      "@kit/ui/breadcrumb": [
+        "./kit/ui/src/shadcn/breadcrumb.tsx"
+      ],
+      "@kit/ui/button": [
+        "./kit/ui/src/shadcn/button.tsx"
+      ],
+      "@kit/ui/button-group": [
+        "./kit/ui/src/shadcn/button-group.tsx"
+      ],
+      "@kit/ui/calendar": [
+        "./kit/ui/src/shadcn/calendar.tsx"
+      ],
+      "@kit/ui/card": [
+        "./kit/ui/src/shadcn/card.tsx"
+      ],
+      "@kit/ui/chart": [
+        "./kit/ui/src/shadcn/chart.tsx"
+      ],
+      "@kit/ui/checkbox": [
+        "./kit/ui/src/shadcn/checkbox.tsx"
+      ],
+      "@kit/ui/collapsible": [
+        "./kit/ui/src/shadcn/collapsible.tsx"
+      ],
+      "@kit/ui/command": [
+        "./kit/ui/src/shadcn/command.tsx"
+      ],
+      "@kit/ui/data-table": [
+        "./kit/ui/src/shadcn/data-table.tsx"
+      ],
+      "@kit/ui/dialog": [
+        "./kit/ui/src/shadcn/dialog.tsx"
+      ],
+      "@kit/ui/dropdown-menu": [
+        "./kit/ui/src/shadcn/dropdown-menu.tsx"
+      ],
+      "@kit/ui/form": [
+        "./kit/ui/src/shadcn/form.tsx"
+      ],
+      "@kit/ui/global-loader": [
+        "./kit/ui/src/makerkit/global-loader.tsx"
+      ],
+      "@kit/ui/heading": [
+        "./kit/ui/src/shadcn/heading.tsx"
+      ],
+      "@kit/ui/if": [
+        "./kit/ui/src/makerkit/if.tsx"
+      ],
+      "@kit/ui/image-uploader": [
+        "./kit/ui/src/makerkit/image-uploader.tsx"
+      ],
+      "@kit/ui/input": [
+        "./kit/ui/src/shadcn/input.tsx"
+      ],
+      "@kit/ui/input-group": [
+        "./kit/ui/src/shadcn/input-group.tsx"
+      ],
+      "@kit/ui/input-otp": [
+        "./kit/ui/src/shadcn/input-otp.tsx"
+      ],
+      "@kit/ui/label": [
+        "./kit/ui/src/shadcn/label.tsx"
+      ],
+      "@kit/ui/language-selector": [
+        "./kit/ui/src/makerkit/language-selector.tsx"
+      ],
+      "@kit/ui/loading-overlay": [
+        "./kit/ui/src/makerkit/loading-overlay.tsx"
+      ],
+      "@kit/ui/multi-step-form": [
+        "./kit/ui/src/makerkit/multi-step-form.tsx"
+      ],
+      "@kit/ui/navigation-schema": [
+        "./kit/ui/src/makerkit/navigation-config.schema.ts"
+      ],
+      "@kit/ui/oauth-provider-logo-image": [
+        "./kit/ui/src/makerkit/oauth-provider-logo-image.tsx"
+      ],
+      "@kit/ui/page": [
+        "./kit/ui/src/makerkit/page.tsx"
+      ],
+      "@kit/ui/popover": [
+        "./kit/ui/src/shadcn/popover.tsx"
+      ],
+      "@kit/ui/profile-avatar": [
+        "./kit/ui/src/makerkit/profile-avatar.tsx"
+      ],
+      "@kit/ui/radio-group": [
+        "./kit/ui/src/shadcn/radio-group.tsx"
+      ],
+      "@kit/ui/select": [
+        "./kit/ui/src/shadcn/select.tsx"
+      ],
+      "@kit/ui/separator": [
+        "./kit/ui/src/shadcn/separator.tsx"
+      ],
+      "@kit/ui/shadcn-sidebar": [
+        "./kit/ui/src/shadcn/sidebar.tsx"
+      ],
+      "@kit/ui/sheet": [
+        "./kit/ui/src/shadcn/sheet.tsx"
+      ],
+      "@kit/ui/sidebar": [
+        "./kit/ui/src/makerkit/sidebar.tsx"
+      ],
+      "@kit/ui/skeleton": [
+        "./kit/ui/src/shadcn/skeleton.tsx"
+      ],
+      "@kit/ui/sonner": [
+        "./kit/ui/src/shadcn/sonner.tsx"
+      ],
+      "@kit/ui/spinner": [
+        "./kit/ui/src/makerkit/spinner.tsx"
+      ],
+      "@kit/ui/switch": [
+        "./kit/ui/src/shadcn/switch.tsx"
+      ],
+      "@kit/ui/table": [
+        "./kit/ui/src/shadcn/table.tsx"
+      ],
+      "@kit/ui/tabs": [
+        "./kit/ui/src/shadcn/tabs.tsx"
+      ],
+      "@kit/ui/textarea": [
+        "./kit/ui/src/shadcn/textarea.tsx"
+      ],
+      "@kit/ui/tooltip": [
+        "./kit/ui/src/shadcn/tooltip.tsx"
+      ],
+      "@kit/ui/top-loading-bar": [
+        "./kit/ui/src/makerkit/top-loading-bar-indicator.tsx"
+      ],
+      "@kit/ui/trans": [
+        "./kit/ui/src/makerkit/trans.tsx"
+      ],
+      "@kit/ui/utils": [
+        "./kit/ui/src/lib/utils/index.ts"
+      ],
+      "@kit/ui/version-updater": [
+        "./kit/ui/src/makerkit/version-updater.tsx"
+      ]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    ".next/types/**/*.ts",
+    "*.ts",
+    "*.tsx",
+    "./config/**/*.ts",
+    "components/**/*",
+    "lib/**/*.ts",
+    "app",
+    "kit",
+    ".next/dev/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    ".next"
+  ]
+}

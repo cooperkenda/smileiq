@@ -1,0 +1,250 @@
+/*
+ * Pins, clusters and the "you are here" dot of the practices map.
+ *
+ * Plain CSS because Leaflet builds these elements from HTML strings that the
+ * Tailwind scanner never sees. Every colour is a token from
+ * styles/shadcn-ui.css; nothing here names a colour of its own.
+ */
+
+.practices-map .leaflet-container {
+  background: var(--muted);
+  font: inherit;
+}
+
+/* The street basemap is busy and colourful; quieten it so the pins and their
+   ownership colours carry the picture. Imagery is left alone. */
+
+.practices-map .practices-map__streets {
+  filter: saturate(0.3) brightness(1.04);
+}
+
+.practices-map .leaflet-container:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: -2px;
+}
+
+/* Tile credits: Leaflet's own control, restyled with tokens and lifted clear
+   of the panels the parent floats over the bottom and right edges. */
+
+.practices-map .leaflet-bottom.leaflet-right {
+  right: var(--practices-map-inset-right, 0px);
+  bottom: var(--practices-map-inset-bottom, 0px);
+}
+
+.practices-map .leaflet-container .leaflet-control-attribution {
+  margin: 0;
+  padding: 2px 6px;
+  background: color-mix(in srgb, var(--background) 80%, transparent);
+  color: var(--muted-foreground);
+  font-size: 11px;
+  line-height: 16px;
+}
+
+.practices-map .leaflet-container .leaflet-control-attribution a {
+  color: var(--foreground);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.practices-map .leaflet-container .leaflet-control-attribution a:hover {
+  text-decoration: underline;
+}
+
+/* Practice pin: a small tile with the favicon and a ring in the ownership
+   colour. The dot stands in when there is no favicon to show. */
+
+.practice-pin {
+  --pin-color: var(--ownership-unknown);
+  outline: none;
+}
+
+.practice-pin__tile {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border: 2px solid var(--pin-color);
+  border-radius: calc(var(--radius) - 2px);
+  background: var(--card);
+  box-shadow: var(--card-shadow);
+}
+
+.practice-pin__logo {
+  display: block;
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+}
+
+.practice-pin__dot {
+  display: block;
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  background: var(--pin-color);
+}
+
+/* A favicon that fails to load is removed from the tile, which brings the
+   dot back. */
+.practice-pin__tile:has(.practice-pin__logo) .practice-pin__dot {
+  display: none;
+}
+
+.practice-pin:hover .practice-pin__tile {
+  transform: scale(1.12);
+}
+
+.practice-pin:focus-visible .practice-pin__tile,
+.practice-cluster:focus-visible .practice-cluster__bubble {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.practice-pin--selected .practice-pin__tile {
+  border-width: 3px;
+  box-shadow:
+    0 0 0 4px color-mix(in srgb, var(--pin-color) 35%, transparent),
+    var(--card-shadow);
+}
+
+.practice-pin--selected .practice-pin__logo {
+  width: 22px;
+  height: 22px;
+}
+
+.practice-pin--selected .practice-pin__dot {
+  width: 14px;
+  height: 14px;
+}
+
+/* Quick save badge: a small round button on the pin's top right corner.
+   "+" adds the practice to a list, a check shows it is saved. Drawn in CSS
+   because Leaflet builds the pin from an HTML string. */
+
+.practice-pin {
+  overflow: visible;
+}
+
+.practice-pin__save {
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  border: 2px solid var(--card);
+  box-shadow: var(--card-shadow);
+}
+
+.practice-pin__save--add {
+  background:
+    linear-gradient(
+        var(--brand-primary-foreground),
+        var(--brand-primary-foreground)
+      )
+      center / 8px 2px no-repeat,
+    linear-gradient(
+        var(--brand-primary-foreground),
+        var(--brand-primary-foreground)
+      )
+      center / 2px 8px no-repeat,
+    var(--brand-primary);
+  cursor: pointer;
+  transition: transform 120ms ease;
+}
+
+.practice-pin__save--add:hover {
+  transform: scale(1.18);
+  background-color: var(--brand-ink);
+}
+
+.practice-pin__save--saving {
+  background: var(--brand-primary);
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.practice-pin__save--saved {
+  background: var(--brand-success);
+}
+
+.practice-pin__save--saved::after {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 2px;
+  width: 4px;
+  height: 8px;
+  border: solid var(--brand-primary-foreground);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* Cluster: a round count bubble in the primary colour. */
+
+.practice-cluster {
+  outline: none;
+}
+
+.practice-cluster__bubble {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border: 2px solid var(--background);
+  border-radius: 9999px;
+  background: var(--brand-primary);
+  box-shadow: var(--card-shadow);
+  color: var(--brand-primary-foreground);
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.practice-cluster:hover .practice-cluster__bubble {
+  box-shadow:
+    0 0 0 4px color-mix(in srgb, var(--brand-primary) 30%, transparent),
+    var(--card-shadow);
+}
+
+/* The lines from a spread-out cluster to its pins. Leaflet writes its own
+   stroke as an SVG attribute, which a CSS rule outranks. */
+.practice-spider-leg {
+  stroke: var(--muted-foreground);
+}
+
+/* The viewer's own position and how sure the browser is about it. */
+
+.practice-user-dot__core {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 3px solid var(--background);
+  border-radius: 9999px;
+  background: var(--brand-progress);
+  box-shadow:
+    0 0 0 1px color-mix(in srgb, var(--brand-progress) 45%, transparent),
+    var(--card-shadow);
+}
+
+.practice-user-accuracy {
+  fill: var(--brand-progress);
+  fill-opacity: 0.12;
+  stroke: var(--brand-progress);
+  stroke-opacity: 0.5;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .practice-pin__tile,
+  .practice-cluster__bubble {
+    transition:
+      transform 120ms ease,
+      box-shadow 120ms ease;
+  }
+}

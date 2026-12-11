@@ -1,0 +1,107 @@
+{
+  "confidence": {
+    "confirmed": "Confirmed",
+    "estimated": "Estimated",
+    "inferred": "Inferred",
+    "unverified": "Unverified"
+  },
+  "footer": {
+    "tagline": "Dental practice intelligence"
+  },
+  "nav": {
+    "ariaLabel": "Main",
+    "dsos": "DSOs",
+    "lists": "Lists",
+    "market": "Market Map",
+    "overview": "Overview",
+    "practices": "Practices"
+  },
+  "notFound": {
+    "browseDsos": "Browse DSOs",
+    "browsePractices": "Browse Practices",
+    "description": "We couldn't find that record. It may have moved or never existed.",
+    "title": "Not found"
+  },
+  "overview": {
+    "changes": {
+      "bulk": {
+        "addedDso_one": "{{dso}}: {{formatted}} practice added",
+        "addedDso_other": "{{dso}}: {{formatted}} practices added",
+        "added_one": "{{formatted}} practice added",
+        "added_other": "{{formatted}} practices added",
+        "closed_one": "{{formatted}} practice marked closed",
+        "closed_other": "{{formatted}} practices marked closed",
+        "nowOwnedBy_one": "{{formatted}} practice now owned by {{dso}}",
+        "nowOwnedBy_other": "{{formatted}} practices now owned by {{dso}}",
+        "ownership_one": "{{formatted}} ownership change",
+        "ownership_other": "{{formatted}} ownership changes",
+        "researched_one": "Details refreshed for {{formatted}} practice",
+        "researched_other": "Details refreshed for {{formatted}} practices",
+        "status_one": "{{formatted}} status change",
+        "status_other": "{{formatted}} status changes"
+      },
+      "description": "What is new in the directory, newest first",
+      "empty": "No changes recorded yet. New practices, ownership changes and closures show up here.",
+      "emptyFiltered": "No changes of this kind yet.",
+      "event": {
+        "active": "Marked active",
+        "added": "Added",
+        "addedDso": "Added as a {{dso}} location",
+        "closed": "Marked closed",
+        "inactive": "Marked inactive",
+        "independentFrom": "Now independent, was {{previous}}",
+        "nowDso": "Now DSO owned",
+        "nowGroup": "Now part of a group",
+        "nowIndependent": "Now independent",
+        "nowOwnedBy": "Now owned by {{dso}}",
+        "ownerChanged": "Now owned by {{dso}}, was {{previous}}",
+        "ownershipUnknown": "Ownership now unknown",
+        "reopened": "Reopened",
+        "researched": "Details refreshed",
+        "statusUnknown": "Status now unknown"
+      },
+      "filters": {
+        "added": "Added",
+        "all": "All",
+        "label": "Kind of change",
+        "ownership": "Ownership",
+        "researched": "Researched",
+        "status": "Status"
+      },
+      "moreRegions": "{{list}} and {{formatted}} more",
+      "showMore": "Show More",
+      "source": "From {{source}}",
+      "title": "Recent changes",
+      "today": "Today",
+      "yesterday": "Yesterday"
+    },
+    "coverageEmpty": "No practices loaded yet.",
+    "coverageTitle": "Coverage by province",
+    "description": "The single source of truth for dental practices. Every practice in the market, enriched with ownership, technology and growth context, with a source and freshness date on every field.",
+    "ownershipSplit": "Independent {{independents}} · DSO-owned {{dsoOwned}}",
+    "pmsDescription": "Practice management systems in use across the market",
+    "pmsEmpty": "No technology data yet. PMS detection populates the <code>practice_technologies</code> table.",
+    "pmsTitle": "PMS distribution",
+    "stats": {
+      "dsos": "DSOs / groups",
+      "practices": "Practices",
+      "providers": "Providers",
+      "provinces": "Provinces covered"
+    },
+    "title": "Dental practice data, finally organized.",
+    "unknownProvince": "Unknown"
+  },
+  "ownershipType": {
+    "dso": "DSO",
+    "group": "Group",
+    "independent": "Independent",
+    "unknown": "Unknown"
+  },
+  "provenance": {
+    "asOf": "as of {{date}}",
+    "recordVerified": "Record last verified {{date}}. Field-level source not yet recorded.",
+    "source": "Source: {{name}}",
+    "sourceUnknown": "Source: Unknown source",
+    "verified": "Verified {{date}}"
+  }
+}

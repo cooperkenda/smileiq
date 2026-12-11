@@ -40,3 +40,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local-only seeds (personal admin account and password): never commit
+supabase/seeds/*.local.sql

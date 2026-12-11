@@ -1,0 +1,49 @@
+-- ============================================================================
+-- Seed: the local super admin. LOCAL DEVELOPMENT ONLY.
+--
+-- NEVER RUN THIS AGAINST PRODUCTION (or any hosted project): it creates a
+-- super admin with a password that is written in this file. Seeds run on
+-- `supabase db reset` against the local stack only; do not pass
+-- `--include-seed` to `supabase db push`, and do not paste this into the
+-- hosted SQL editor.
+--
+-- HOW TO USE: copy this file to `90-super-admin.local.sql` in this folder
+-- (git ignores *.local.sql), then replace the email and password with your
+-- own. The copy runs on every `supabase db reset`; this .example file does
+-- not (the seed glob only reads *.sql).
+--
+-- One confirmed auth user who can sign in with a password and passes
+-- public.is_super_admin() / public.is_active_super_admin()
+-- (schemas/03-super-admin.sql), so the Dev Tracker opens locally.
+-- Placeholders below: admin@example.com / change-me
+-- "role": "super-admin" in raw_app_meta_data is what makes it a super admin.
+-- The auth.identities row is what lets the password sign-in work.
+-- ============================================================================
+
+--
+-- Data for Name: users; Type: TABLE DATA; Schema: auth
+--
+INSERT INTO "auth"."users" ("instance_id", "id", "aud", "role", "email", "encrypted_password", "email_confirmed_at",
+                            "invited_at", "confirmation_token", "confirmation_sent_at", "recovery_token",
+                            "recovery_sent_at", "email_change_token_new", "email_change", "email_change_sent_at",
+                            "last_sign_in_at", "raw_app_meta_data", "raw_user_meta_data", "is_super_admin",
+                            "created_at", "updated_at", "phone", "phone_confirmed_at", "phone_change",
+                            "phone_change_token", "phone_change_sent_at", "email_change_token_current",
+                            "email_change_confirm_status", "banned_until", "reauthentication_token",
+                            "reauthentication_sent_at", "is_sso_user", "deleted_at", "is_anonymous")
+VALUES
+  ('00000000-0000-0000-0000-000000000000', 'a0000000-0000-0000-0000-000000000001', 'authenticated', 'authenticated', 'admin@example.com',
+   extensions.crypt('change-me', extensions.gen_salt('bf', 10)), now(), NULL, '', NULL, '', NULL, '', '',
+   NULL, NULL, '{"provider": "email", "providers": ["email"], "role": "super-admin"}',
+   '{"sub": "a0000000-0000-0000-0000-000000000001", "email": "admin@example.com", "email_verified": true, "phone_verified": false, "name": "Local Admin"}',
+   NULL, now(), now(), NULL, NULL, '', '', NULL, '', 0, NULL, '', NULL, false, NULL, false)
+ON CONFLICT ("id") DO NOTHING;
+
+--
+-- Data for Name: identities; Type: TABLE DATA; Schema: auth
+--
+INSERT INTO "auth"."identities" ("provider_id", "user_id", "identity_data", "provider", "last_sign_in_at",
+                                 "created_at", "updated_at", "id")
+VALUES
+  ('a0000000-0000-0000-0000-000000000001', 'a0000000-0000-0000-0000-000000000001', '{"sub": "a0000000-0000-0000-0000-000000000001", "email": "admin@example.com", "email_verified": true, "phone_verified": false}', 'email', now(), now(), now(), 'b0000000-0000-0000-0000-000000000001')
+ON CONFLICT ("id") DO NOTHING;

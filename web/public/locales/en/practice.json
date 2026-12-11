@@ -1,0 +1,140 @@
+{
+  "back": "Practices",
+  "contact": {
+    "bookOnline": "Book online",
+    "booking": "Booking",
+    "email": "Email",
+    "fax": "Fax",
+    "languages": "Languages",
+    "phone": "Phone",
+    "title": "Contact",
+    "website": "Website"
+  },
+  "details": {
+    "adminStaff": "Admin staff",
+    "assistants": "Assistants",
+    "dentists": "Dentists",
+    "hygienists": "Hygienists",
+    "npi": "NPI",
+    "opened": "Opened",
+    "operatories": "Operatories",
+    "services": "Services",
+    "specialties": "Specialties",
+    "staff": "Staff",
+    "title": "Practice details",
+    "type": "Type"
+  },
+  "growth": {
+    "empty": "No growth signals recorded yet.",
+    "title": "Growth signals ({{count}})"
+  },
+  "header": {
+    "accepting": "Accepting new patients",
+    "doingBusinessAs": "Doing business as {{name}}",
+    "lastCrawled": "Last crawled {{date}}",
+    "lastVerified": "Last verified {{date}}",
+    "notAccepting": "Not accepting new patients"
+  },
+  "hours": {
+    "closed": "Closed",
+    "days": {
+      "fri": "Friday",
+      "mon": "Monday",
+      "sat": "Saturday",
+      "sun": "Sunday",
+      "thu": "Thursday",
+      "tue": "Tuesday",
+      "wed": "Wednesday"
+    },
+    "empty": "No hours recorded yet.",
+    "evenings": "Evenings",
+    "range": "{{open}} to {{close}}",
+    "saturdays": "Saturdays",
+    "sundays": "Sundays",
+    "title": "Hours",
+    "weeklyHours": "Weekly hours",
+    "weeklyHoursValue": "{{hours}} h"
+  },
+  "location": {
+    "address": "Address",
+    "city": "City",
+    "country": "Country",
+    "parking": "Parking",
+    "postalCode": "Postal code",
+    "province": "Province",
+    "title": "Location",
+    "transitAccessible": "Transit accessible",
+    "viewOnMap": "View on map",
+    "wheelchairAccessible": "Wheelchair accessible"
+  },
+  "ownership": {
+    "dso": "DSO",
+    "owner": "Owner",
+    "title": "Ownership",
+    "type": "Type"
+  },
+  "patientAccess": {
+    "acceptingNewPatients": "Accepting new patients",
+    "acceptsWalkIns": "Accepts walk-ins",
+    "cdcpParticipating": "CDCP participating",
+    "directBilling": "Direct billing",
+    "feeGuideAligned": "Fee guide aligned",
+    "insurancePlans": "Insurance plans",
+    "publishedPricing": "Published pricing",
+    "title": "Patient access"
+  },
+  "providers": {
+    "defaultRole": "Provider",
+    "empty": "No providers recorded yet.",
+    "title": "Providers ({{count}})",
+    "unknown": "Unknown"
+  },
+  "quality": {
+    "completeness": "Completeness",
+    "lastCrawled": "Last crawled",
+    "lastVerified": "Last verified",
+    "normalizedAddress": "Normalized address",
+    "title": "Data quality"
+  },
+  "reviews": {
+    "captured": "Captured",
+    "empty": "No review snapshots recorded yet.",
+    "firstReview": "First review",
+    "mostRecent": "Most recent",
+    "platform": "Platform",
+    "rating": "Rating",
+    "reviews": "Reviews",
+    "title": "Reviews ({{count}})"
+  },
+  "technology": {
+    "categories": {
+      "analytics": "Analytics",
+      "billing": "Billing",
+      "ehr": "EHR",
+      "imaging": "Imaging",
+      "other": "Other",
+      "patient_comms": "Patient Comms",
+      "pms": "PMS",
+      "scheduling": "Scheduling",
+      "website": "Website"
+    },
+    "category": "Category",
+    "confidence": "Confidence",
+    "deployment": "Deployment",
+    "detectedVia": "Detected via",
+    "empty": "No technology detected yet. PMS and tech stack populate the <code>practice_technologies</code> table.",
+    "evidence": "Evidence",
+    "former": "Former",
+    "lastDetected": "Last detected",
+    "source": "Source",
+    "technology": "Technology",
+    "title": "Technology ({{count}})",
+    "unknown": "Unknown"
+  },
+  "webPresence": {
+    "domain": "Domain",
+    "domainExpires": "Domain expires",
+    "domainRegistered": "Domain registered",
+    "title": "Web presence"
+  }
+}
